@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Çeyiz Rehberi — Yeni bir başlangıç, en güzel hazırlık</title>
+<meta name="description" content="Çeyiz ve düğün listeni, bütçeni eşinle birlikte planla ve takip et.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #C37883;
+    --primary-dark: #A15C68;
+    --bg: #FBF5F1;
+    --surface: #FFFFFF;
+    --text: #12162A;
+    --muted: #8B8680;
+    --border: #EAD9D2;
+    --secondary-light: #F6E3E6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .serif { font-family: 'Playfair Display', serif; }
+
+  header {
+    padding: 24px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  header img {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+  header span {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .hero {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+    text-align: center;
+  }
+  .hero img.icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 28px;
+    box-shadow: 0 12px 32px rgba(122, 46, 59, 0.2);
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 0 0 14px;
+  }
+  .hero p.tagline {
+    font-size: 17px;
+    color: var(--muted);
+    line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto 36px;
+  }
+
+  .cta-row {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(195, 120, 131, 0.35);
+  }
+  .btn-disabled {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    cursor: default;
+  }
+  .btn-disabled:hover { transform: none; }
+
+  .features {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 24px 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .feature-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+  }
+  .feature-card .emoji {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: var(--secondary-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 14px;
+  }
+  .feature-card h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+  }
+  .feature-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 20px 48px;
+    border-top: 1px solid var(--border);
+  }
+  footer a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0 10px;
+  }
+  footer .copyright {
+    display: block;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="icon.png" alt="Çeyiz Rehberi">
+  <span>Çeyiz Rehberi</span>
+</header>
+
+<section class="hero">
+  <img class="icon" src="icon.png" alt="Çeyiz Rehberi uygulama ikonu">
+  <h1 class="serif">Yeni bir başlangıç,<br>en güzel hazırlık.</h1>
+  <p class="tagline">
+    Çeyiz ve düğün listenizi, bütçenizi eşinizle birlikte planlayın ve
+    takip edin. Kategorili listeler, hazır paketler, taksit takibi ve
+    daha fazlası tek uygulamada.
+  </p>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://expo.dev/artifacts/eas/AVDWu1Jo6CPg6wrBdgk73wicA8X4W5AaFiY1Pyf-2CY.apk">
+      📲 Android için indir
+    </a>
+    <span class="btn btn-disabled">
+      🍎 iOS — Çok yakında
+    </span>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature-card">
+    <div class="emoji">📋</div>
+    <h3>Kategorili Çeyiz Listesi</h3>
+    <p>Mutfaktan hole, 8 kategoride kapsamlı liste. Hazır paketlerle anında doldurun.</p>
+  </div>
+  <div class="feature-card">
+    <div class="emoji">💑</div>
+    <h3>Eşinizle Birlikte</h3>
+    <p>Davet kodunu paylaşın, aynı listeye erişin. Değişiklikler anında senkronize olur.</p>
+  </div>
+  <div class="feature-card">
+    <div class="emoji">💰</div>
+    <h3>Bütçe ve Taksit Takibi</h3>
+    <p>Hedef bütçenizi belirleyin, harcadığınızı görün. Taksitli ürünler için aylık ödeme takvimi.</p>
+  </div>
+  <div class="feature-card">
+    <div class="emoji">💍</div>
+    <h3>Düğün Planlaması</h3>
+    <p>Gelinlik, damatlık, salon, fotoğraf ve daha fazlası için ayrı düğün bütçesi.</p>
+  </div>
+  <div class="feature-card">
+    <div class="emoji">📸</div>
+    <h3>Görsel Ekleyin</h3>
+    <p>Beğendiğiniz ürünün fotoğrafını ekleyin, listenizde görsel olarak görün.</p>
+  </div>
+  <div class="feature-card">
+    <div class="emoji">⏳</div>
+    <h3>Geri Sayım</h3>
+    <p>Düğün ve nişan tarihiniz için geri sayım yapın, hiçbir şeyi son ana bırakmayın.</p>
+  </div>
+</section>
+
+<footer>
+  <a href="https://turgay30.github.io/ceyiz-rehberi-privacy/">Gizlilik Politikası</a>
+  <a href="mailto:turgayturan705@gmail.com">İletişim</a>
+  <span class="copyright">© 2026 Çeyiz Rehberi</span>
+</footer>
+
+</body>
+</html>
